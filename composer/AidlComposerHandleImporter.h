@@ -32,6 +32,7 @@
 #include <sys/stat.h>
 #include <unistd.h>
 #include <map>
+#include <vector>
 
 #include <SnapHandle.h>
 #include <Error.h>
